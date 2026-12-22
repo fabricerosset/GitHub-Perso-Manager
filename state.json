@@ -1,77 +1,77 @@
 {
   "branches": {},
   "stale_branches": {
-    "fabricerosset/PokeNinjaGo/codex/m2b-clean-builds": {
-      "number": 116,
-      "author": "fabricerosset",
-      "head_branch": "codex/m2b-clean-builds",
-      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/116",
-      "repo": "fabricerosset/PokeNinjaGo",
-      "merged_at": "2026-12-16T16:49:48Z",
-      "title": "Integrate M2B clean build verification"
-    },
     "fabricerosset/PokeNinjaGo/codex/pokemon-comfyui-sprites": {
+      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/118",
       "number": 118,
       "author": "fabricerosset",
       "head_branch": "codex/pokemon-comfyui-sprites",
-      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/118",
-      "repo": "fabricerosset/PokeNinjaGo",
+      "title": "Integrate sprite generation branch",
       "merged_at": "2026-12-16T16:44:48Z",
-      "title": "Integrate sprite generation branch"
+      "repo": "fabricerosset/PokeNinjaGo"
     },
     "fabricerosset/astranvil-games-site/codex/ninjago-cover": {
+      "url": "https://github.com/fabricerosset/astranvil-games-site/pull/196",
       "number": 196,
       "author": "fabricerosset",
       "head_branch": "codex/ninjago-cover",
-      "url": "https://github.com/fabricerosset/astranvil-games-site/pull/196",
-      "repo": "fabricerosset/astranvil-games-site",
+      "title": "Add Elemental Clash catalogue cover",
       "merged_at": "2026-12-16T16:43:44Z",
-      "title": "Add Elemental Clash catalogue cover"
+      "repo": "fabricerosset/astranvil-games-site"
     },
     "fabricerosset/astranvil-games-site/codex/la-revanche-du-chasseur": {
+      "url": "https://github.com/fabricerosset/astranvil-games-site/pull/198",
       "number": 198,
       "author": "fabricerosset",
       "head_branch": "codex/la-revanche-du-chasseur",
-      "url": "https://github.com/fabricerosset/astranvil-games-site/pull/198",
-      "repo": "fabricerosset/astranvil-games-site",
+      "title": "Preparer la fiche de La revanche du chasseur",
       "merged_at": "2026-12-16T16:44:02Z",
-      "title": "Preparer la fiche de La revanche du chasseur"
-    },
-    "fabricerosset/PokeNinjaGo/codex/m3b-online-duel": {
-      "number": 117,
-      "author": "fabricerosset",
-      "head_branch": "codex/m3b-online-duel",
-      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/117",
-      "repo": "fabricerosset/PokeNinjaGo",
-      "merged_at": "2026-12-16T16:48:58Z",
-      "title": "Integrate M3B online duel QA"
-    },
-    "fabricerosset/PokeNinjaGo/codex/fix-combat-redesign-fixture": {
-      "number": 115,
-      "author": "fabricerosset",
-      "head_branch": "codex/fix-combat-redesign-fixture",
-      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/115",
-      "repo": "fabricerosset/PokeNinjaGo",
-      "merged_at": "2026-12-16T16:48:52Z",
-      "title": "Fix combat redesign test fixture"
+      "repo": "fabricerosset/astranvil-games-site"
     },
     "fabricerosset/blssed-by-rpp-template/kiro/bc04-course-notes": {
+      "url": "https://github.com/fabricerosset/blssed-by-rpp-template/pull/6",
       "number": 6,
       "author": "fabricerosset",
       "head_branch": "kiro/bc04-course-notes",
-      "url": "https://github.com/fabricerosset/blssed-by-rpp-template/pull/6",
-      "repo": "fabricerosset/blssed-by-rpp-template",
+      "title": "Add BC04 course notes",
       "merged_at": "2026-12-16T16:44:36Z",
-      "title": "Add BC04 course notes"
+      "repo": "fabricerosset/blssed-by-rpp-template"
+    },
+    "fabricerosset/PokeNinjaGo/codex/m3b-online-duel": {
+      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/117",
+      "number": 117,
+      "author": "fabricerosset",
+      "head_branch": "codex/m3b-online-duel",
+      "title": "Integrate M3B online duel QA",
+      "merged_at": "2026-12-16T16:48:58Z",
+      "repo": "fabricerosset/PokeNinjaGo"
+    },
+    "fabricerosset/PokeNinjaGo/codex/m2b-clean-builds": {
+      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/116",
+      "number": 116,
+      "author": "fabricerosset",
+      "head_branch": "codex/m2b-clean-builds",
+      "title": "Integrate M2B clean build verification",
+      "merged_at": "2026-12-16T16:49:48Z",
+      "repo": "fabricerosset/PokeNinjaGo"
+    },
+    "fabricerosset/PokeNinjaGo/codex/fix-combat-redesign-fixture": {
+      "url": "https://github.com/fabricerosset/PokeNinjaGo/pull/115",
+      "number": 115,
+      "author": "fabricerosset",
+      "head_branch": "codex/fix-combat-redesign-fixture",
+      "title": "Fix combat redesign test fixture",
+      "merged_at": "2026-12-16T16:48:52Z",
+      "repo": "fabricerosset/PokeNinjaGo"
     },
     "fabricerosset/astranvil-games-site/codex/lto-accueil-isole": {
+      "url": "https://github.com/fabricerosset/astranvil-games-site/pull/197",
       "number": 197,
       "author": "fabricerosset",
       "head_branch": "codex/lto-accueil-isole",
-      "url": "https://github.com/fabricerosset/astranvil-games-site/pull/197",
-      "repo": "fabricerosset/astranvil-games-site",
+      "title": "Préparer le contrôle isolé des exports Godot",
       "merged_at": "2026-12-16T16:43:51Z",
-      "title": "Préparer le contrôle isolé des exports Godot"
+      "repo": "fabricerosset/astranvil-games-site"
     }
   },
   "prs": {}
